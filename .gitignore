@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.DS_Store
+*.log
+
+# Generated site output (created per-session, not part of the plugin)
+BRIEF.md
+CONTENT.md
+DESIGN.md
+STRUCTURE.md
+PROJECT-PLAN.md

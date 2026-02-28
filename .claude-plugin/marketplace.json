@@ -1,0 +1,16 @@
+{
+  "name": "keegan-local",
+  "description": "Keegan's local plugins",
+  "owner": {
+    "name": "Keegan Ratner"
+  },
+  "plugins": [
+    {
+      "name": "website-one-shot",
+      "description": "Create complete, production-ready demo websites for businesses",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
